@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>AEON Biopharma, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;600;700&amp;family=Golos+Text:wght@400;500;600;700&amp;family=M+PLUS+1+Code:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  AEON Biopharma, Inc. — IR display banner, 300x600 — Concept A: Photo / Dark.
+  Promotes: https://media-console-group.github.io/aeonbiopharma-ir-concept/
+  Full-bleed real photography per slide (Ken Burns zoom + scrims), a
+  floating stat chip, persistent logo/ticker chrome, stat row + CTA +
+  forward-looking-statements line. Concept C is generated from this file
+  (scripts/build_concept_c.py), so re-run that after every edit here.
+  Every slide's copy and stat must come from the live IR site.
+-->
+
+<div id="banner" aria-label="AEON Biopharma, Inc. investor relations advertisement">
+
+  <div id="slides">
+    <!-- Slide 1: Overview -->
+    <section class="slide" data-index="0">
+      <img class="slide-bg s1" src="assets/slide-1.jpg" alt="The ABP-450 vial, from the AEON IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num"><em>12</em></span>
+          <span class="chip-label">Therapeutic indications<br>targeted, the full label</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">AEON &middot; NYSE American: AEON</div>
+          <h1>A full-label<br>biosimilar to<br><em>BOTOX&reg;.</em></h1>
+          <p>ABP-450 is in development for every therapeutic use on the BOTOX&reg; label.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 2: Market -->
+    <section class="slide" data-index="1">
+      <img class="slide-bg s2" src="assets/slide-2.jpg" alt="Photo from the AEON IR page: the back of a patient's neck">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">~<em>92%</em></span>
+          <span class="chip-label">BOTOX&reg; share of US<br>market value, 2025</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">The market &middot; US therapeutic toxins</div>
+          <h1>One brand.<br>More than<br><em>30 years.</em></h1>
+          <p>About 3,000 neurologists treat ~90% of neurologic BOTOX&reg; patients, per AEON.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 3: Science -->
+    <section class="slide" data-index="2">
+      <img class="slide-bg s3" src="assets/slide-3.jpg" alt="The molecule render from the AEON IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num"><em>100%</em></span>
+          <span class="chip-label">Amino acid identity in<br>regions analyzed, preliminary</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">The science &middot; Analytical similarity</div>
+          <h1>Built to be<br>the same, down<br><em>to the sequence.</em></h1>
+          <p>Pilot study: comparable behavior to BOTOX&reg; under four stress conditions.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 4: Path -->
+    <section class="slide" data-index="3">
+      <img class="slide-bg s4" src="assets/slide-4.jpg" alt="The ABP-450 vial, from the AEON IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">Q1 <em>2027</em></span>
+          <span class="chip-label">Expected start of the<br>CMAP study</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">The path &middot; FDA 351(k)</div>
+          <h1>Two FDA<br>meetings and<br><em>an IND in 2026.</em></h1>
+          <p>The toxin complex has 70+ regulatory approvals worldwide, per AEON.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — sits above the rotating slides -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <div id="logo"><img class="lockup" src="assets/logo-white.svg" alt="AEON" width="96" height="23"></div>
+    <div id="eyebrow">NYSE&nbsp;AMERICAN:&nbsp;AEON<br>INVESTOR&nbsp;RELATIONS</div>
+  </header>
+
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Market proof"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Platform"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Strategic position"></button>
+    </div>
+
+    <div id="stat-row">
+      <div class="stat">
+        <span class="stat-num">$3.5<em>B</em></span>
+        <span class="stat-label">US therapeutic toxin market, 2026 est.</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">70<em>+</em></span>
+        <span class="stat-label">Approvals for the toxin complex</span>
+      </div>
+    </div>
+
+    <a href="#" id="cta">
+      <span>Explore AEON IR</span>
+      <svg viewBox="0 0 16 16" id="cta-arrow" aria-hidden="true"><path d="M4 8h8M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p id="disclosure">ABP-450 is investigational and not approved as a biosimilar in the US; analytical data are preliminary and not FDA-reviewed. Statements on study timing and FDA review are forward-looking; see SEC filings for risk factors. BOTOX&reg; is a trademark of its owner.</p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
